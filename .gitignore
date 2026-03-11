@@ -1,0 +1,6 @@
+.agent/
+.obsidian/workspace
+.obsidian/workspace-mobile
+.DS_Store
+*.tmp
+*.bak

@@ -1,0 +1,8 @@
+{
+    "livePreview": true,
+    "vimMode": false,
+    "spellcheckLanguages": null,
+    "defaultViewMode": "source",
+    "autoConvertHtml": true,
+    "mobilePullAction": "command-palette:open"
+}
